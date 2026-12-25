@@ -17,7 +17,7 @@ jobs:
     steps:
       # Draft only. Publishing the release in the GitHub UI creates the v* tag,
       # which runs the publish job in dotnet.yml. This workflow must not publish.
-      - uses: release-drafter/release-drafter@v7
+      - uses: release-drafter/release-drafter@v8
         with:
           publish: false
           prerelease: false
